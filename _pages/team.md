@@ -46,6 +46,8 @@ nav_order: 4
 
 ## Alumni
 
+{% include figure.liquid loading="eager" path="assets/img/alumni_2025.jpeg" class="img-fluid rounded z-depth-1" caption="JARM Lab alumni Class 2025" %}
+
 <p class="text-muted"><em>Former lab members will be listed here.</em></p>
 
 ---
